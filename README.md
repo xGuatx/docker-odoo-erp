@@ -87,6 +87,8 @@ body:{"jsonrpc":"2.0","params":{"db":"odoo","login":"admin","password":"test123"
 
 Acces : http://localhost:8069
 
+Au premier demarrage, Odoo affiche la page de creation de base : nom `odoo`, puis identifiant et mot de passe admin au choix.
+
 ## Voir les logs d'authentification
 
 ```bash
